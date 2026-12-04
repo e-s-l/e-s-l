@@ -1,3 +1,5 @@
+I no longer use Github, if I can avoid it.
+
 <details closed align="center">
 <h2><samp>Fye!</samp></h2>
 </summary>
